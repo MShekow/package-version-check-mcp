@@ -133,7 +133,7 @@ jobs:
         uses: sigstore/cosign-installer@v4.1.4
         with:
           # renovate: datasource=github-tags depName=sigstore/cosign versioning=semver
-          cosign-release: 'v3.1.6'
+          cosign-release: 'v3.1.7'
 
       - name: Sign image
         run: |
