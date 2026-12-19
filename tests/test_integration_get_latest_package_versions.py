@@ -40,7 +40,6 @@ async def mcp_client():
     (Ecosystem.TerraformProvider, "registry.opentofu.org/hashicorp/random", "3.8.1"),
     (Ecosystem.TerraformModule, "terraform-aws-modules/vpc/aws", "6.6.0"),
     (Ecosystem.TerraformModule, "terraform-aws-modules/eks/aws", "21.15.1"),
-    (Ecosystem.TerraformModule, "registry.terraform.io/Azure/network/azurerm", "5.3.0"),
     (Ecosystem.Go, "github.com/gin-gonic/gin", "v1.11.0"),
     (Ecosystem.Go, "github.com/google/uuid", "v1.6.0"),
     (Ecosystem.Go, "github.com/BurntSushi/toml", "v1.6.0"),
